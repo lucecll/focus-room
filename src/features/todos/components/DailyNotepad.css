@@ -1,0 +1,265 @@
+.notepad {
+  width: 100%;
+  max-width: 520px;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  background: var(--color-paper);
+  color: var(--color-paper-text);
+  box-shadow:
+    0 8px 24px rgb(0 0 0 / 12%),
+    0 2px 6px rgb(0 0 0 / 8%);
+}
+
+.notepad__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.notepad__eyebrow {
+  font-size: 0.65rem;
+  letter-spacing: 0.2rem;
+  color: var(--color-paper-muted);
+}
+
+.notepad__header h2 {
+  margin: 0.5rem 0;
+  font-family: Georgia, serif;
+  font-size: 1.7rem;
+  font-weight: 400;
+}
+
+.notepad__header p {
+  margin: 0;
+  color: var(--color-paper-muted);
+  font-size: 0.85rem;
+}
+
+.notepad__progress {
+  flex-shrink: 0;
+  font-size: 0.75rem;
+  color: var(--color-paper-muted);
+}
+
+.notepad__navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-paper-line);
+}
+
+.notepad__navigation label {
+  font-size: 0.8rem;
+}
+
+.notepad__navigation select {
+  max-width: 60%;
+  padding: 0.4rem;
+  border: 1px solid var(--color-paper-line);
+  border-radius: 0.3rem;
+  background: transparent;
+  color: var(--color-paper-text);
+  font: inherit;
+  font-size: 0.8rem;
+}
+
+.notepad__paper {
+  min-height: 260px;
+  padding: 0.5rem 0;
+
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 39px,
+    var(--color-paper-line) 40px
+  );
+
+  background-size: 100% 40px;
+}
+
+.notepad__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.notepad__item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 40px;
+}
+
+.notepad__task {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.notepad__task span {
+  overflow-wrap: anywhere;
+}
+
+.notepad__task input {
+  accent-color: var(--color-surface);
+  cursor: pointer;
+}
+
+.notepad__task input:disabled {
+  cursor: default;
+}
+
+.notepad__item--completed .notepad__task span {
+  text-decoration: line-through;
+  color: var(--color-paper-muted);
+}
+
+.notepad__priority {
+  flex-shrink: 0;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04rem;
+}
+
+.notepad__priority--high {
+  color: var(--color-priority-high);
+}
+
+.notepad__priority--medium {
+  color: var(--color-priority-medium);
+}
+
+.notepad__priority--low {
+  color: var(--color-priority-low);
+}
+
+.notepad__delete {
+  border: none;
+  background: transparent;
+  color: var(--color-paper-muted);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.notepad__delete:hover {
+  color: var(--color-priority-high);
+}
+
+.notepad__empty {
+  padding-top: 2rem;
+  text-align: center;
+  color: var(--color-paper-muted);
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+.notepad__form {
+  margin-top: 1.5rem;
+}
+
+.notepad__form > input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--color-paper-line);
+  border-radius: 0.4rem;
+  background: transparent;
+  color: var(--color-paper-text);
+  font: inherit;
+}
+
+.notepad__form-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.notepad__form-actions select {
+  padding: 0.6rem;
+  border: 1px solid var(--color-paper-line);
+  border-radius: 0.4rem;
+  background: transparent;
+  color: var(--color-paper-text);
+}
+
+.notepad__form-actions button {
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 0.4rem;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+.notepad__form-actions button:hover {
+  background: var(--color-surface);
+}
+
+.notepad__back {
+  margin-top: 1rem;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--color-paper-text);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.notepad button:focus-visible,
+.notepad input:focus-visible,
+.notepad select:focus-visible {
+  outline: 2px solid var(--color-surface);
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .notepad {
+    padding: 1.25rem;
+  }
+
+  .notepad__header h2 {
+    font-size: 1.4rem;
+  }
+}
+
+.task-checkbox {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border: 1.5px solid var(--color-paper-text);
+  border-radius: 3px;
+  background-color: var(--color-paper);
+  cursor: pointer;
+  display: grid;
+  place-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.task-checkbox:checked {
+  background-color: var(--color-paper-text);
+}
+
+.task-checkbox:checked::after {
+  content: "✓";
+  color: var(--color-paper);
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.task-checkbox:hover {
+  border-color: var(--color-paper-muted);
+}
+
+.task-checkbox:focus-visible {
+  outline: 2px solid var(--color-paper-muted);
+  outline-offset: 3px;
+}

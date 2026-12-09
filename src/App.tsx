@@ -1,4 +1,6 @@
 import { Timer } from './features/timer/components/Timer';
+import { DailyNotepad } from './features/todos/components/DailyNotepad';
+
 import './App.css';
 
 function App() {
@@ -9,7 +11,11 @@ function App() {
         <span>Your quiet space</span>
       </header>
 
-      <Timer />
+      <div className="app__workspace">
+        <Timer />
+
+        <DailyNotepad />
+      </div>
     </main>
   );
 }

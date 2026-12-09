@@ -18,4 +18,15 @@
 
   /* States */
   --color-disabled: #69768a;
+  
+  /* Notebook */
+  --color-paper: #f7f1e5;
+  --color-paper-line: #ded8ca;
+  --color-paper-text: #303b4d;
+  --color-paper-muted: #7a7b7c;
+
+  /* Priority */
+  --color-priority-high: #a64b4b;
+  --color-priority-medium: #b48747;
+  --color-priority-low: #5d806d;
 }
