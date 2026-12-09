@@ -1,10 +1,3 @@
-//
-//  useTimer.ts
-//  
-//
-//  Created by CARNOY-LEVY, LUCE on 09/12/2026.
-//
-
 import { useCallback, useEffect, useState } from 'react';
 
 interface UseTimerReturn {
@@ -20,6 +13,11 @@ export function useTimer(duration: number): UseTimerReturn {
   const [endTime, setEndTime] = useState<number | null>(null);
 
   const isRunning = endTime !== null;
+
+  useEffect(() => {
+    setEndTime(null);
+    setRemainingTime(duration);
+  }, [duration]);
 
   const start = useCallback(() => {
     if (endTime !== null || remainingTime <= 0) return;
