@@ -1,0 +1,21 @@
+:root {
+  /* Backgrounds */
+  --color-background: #17243a;
+  --color-surface: #22324b;
+  --color-surface-hover: #2d405c;
+
+  /* Text */
+  --color-text-primary: #f5f0e6;
+  --color-text-secondary: #b8b9bb;
+  --color-text-muted: #8995a6;
+
+  /* Accents */
+  --color-accent: #e8d5b5;
+  --color-accent-hover: #d8c09a;
+
+  /* Borders */
+  --color-border: #3a4b63;
+
+  /* States */
+  --color-disabled: #69768a;
+}
