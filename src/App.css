@@ -1,0 +1,70 @@
+@import './styles/variables.css';
+
+:root {
+  font-family: Arial, sans-serif;
+  background: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.app__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.app__header h1 {
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.app__header span {
+  color: var(--color-text-secondary);
+  font-size: 0.8rem;
+}
+
+.app__workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 520px);
+  align-items: center;
+  gap: 3rem;
+  flex: 1;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.app__workspace > .timer {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .app__workspace {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .app__workspace > .notepad {
+    margin: 0 auto;
+  }
+}
